@@ -1,0 +1,196 @@
+{
+ "snapshot": "v3",
+ "oracle": [],
+ "runs": [
+  {
+   "id": "calib2_ahn4_calib_pan_W_ones_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "pan",
+   "config": "W_ones",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 1,
+    "wd": 1,
+    "wg": 1
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_pan_W_combined_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "pan",
+   "config": "W_combined",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 4,
+    "wd": 4,
+    "wg": 2
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_orbit_W_combined_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "orbit",
+   "config": "W_combined",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 4,
+    "wd": 4,
+    "wg": 2
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_abrupt_W_combined_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "abrupt",
+   "config": "W_combined",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 4,
+    "wd": 4,
+    "wg": 2
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_zoom_W_ones_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "zoom",
+   "config": "W_ones",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 1,
+    "wd": 1,
+    "wg": 1
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_flyover_W_combined_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "flyover",
+   "config": "W_combined",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 4,
+    "wd": 4,
+    "wg": 2
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_abrupt_W_ones_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "abrupt",
+   "config": "W_ones",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 1,
+    "wd": 1,
+    "wg": 1
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_orbit_W_ones_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "orbit",
+   "config": "W_ones",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 1,
+    "wd": 1,
+    "wg": 1
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_zoom_W_combined_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "zoom",
+   "config": "W_combined",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 4,
+    "wd": 4,
+    "wg": 2
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  },
+  {
+   "id": "calib2_ahn4_calib_flyover_W_ones_net5_r0",
+   "dataset": "ahn4_calib",
+   "path": "flyover",
+   "config": "W_ones",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "ws": 1,
+    "wd": 1,
+    "wg": 1
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "calib2"
+  }
+ ]
+}

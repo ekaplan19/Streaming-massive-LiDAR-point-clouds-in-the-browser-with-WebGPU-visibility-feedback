@@ -1,0 +1,26 @@
+{
+  "dataset": "usgs3dep_sf",
+  "tiles": 777,
+  "points": 38556991,
+  "bytes": 283551212,
+  "classCodes": [
+    1,
+    2
+  ],
+  "classTotals": {
+    "1": 29679945,
+    "2": 8877046
+  },
+  "sv": {
+    "p2": 0.003272351560152183,
+    "p50": 0.018809732030101618,
+    "p98": 0.08734811590765344
+  },
+  "colorVariationPresent": false,
+  "params": {
+    "samples": 2048,
+    "k": 16,
+    "seed": 12345
+  },
+  "seconds": 119.375
+}

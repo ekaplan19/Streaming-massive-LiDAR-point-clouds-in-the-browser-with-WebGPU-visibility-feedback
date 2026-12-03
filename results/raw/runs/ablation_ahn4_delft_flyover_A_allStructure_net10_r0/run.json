@@ -1,0 +1,61 @@
+{
+ "id": "ablation_ahn4_delft_flyover_A_allStructure_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "flyover",
+ "config": "A_allStructure",
+ "params": {
+  "policy": "proposed",
+  "visibility": "gpu",
+  "profile": "structure"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "ablation",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "proposed",
+  "visibility": "gpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "structure",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace"
+ },
+ "stats": {
+  "frame": 8741,
+  "bytes": 57300468,
+  "requests": 152,
+  "completed": 152,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 113.58229064941406,
+  "evictions": 0,
+  "decodeMs": 1068.299999833107,
+  "rendered": 10
+ },
+ "cdpTileBytes": 57336787,
+ "cdpTileRequests": 152,
+ "frames": 122,
+ "wallSeconds": 62.586,
+ "errors": [],
+ "finishedAt": "2026-10-13T02:41:51.033Z"
+}

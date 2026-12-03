@@ -1,0 +1,11 @@
+Results, tables and documentation in this repository (results/, paper/build/tables/, docs/, harness/paths/,
+harness/matrices/) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+Copyright (c) 2026 Enes Kaplan, Esma Melike Karipçin, Ramazan Alper Kuçak
+
+The source point clouds are not part of this repository and keep their own licences:
+- AHN4 GeoTiles sub-tiles 37EN1_01 and 37EN1_02: (c) GeoTiles, TU Delft (https://geotiles.citg.tudelft.nl), CC BY 4.0;
+  based on AHN4 (Het Waterschapshuis), public domain (CC0 1.0).
+- USGS 3DEP CA_SanFrancisco_1_B23: U.S. Geological Survey, public domain.
+- Toronto-3D: (c) Geospatial Intelligence Lab, University of Waterloo (Tan et al., CVPRW 2020,
+  doi:10.1109/CVPRW50498.2020.00109), CC BY-NC 4.0. Data derived from it may only be shared under CC BY-NC 4.0.

@@ -1,0 +1,506 @@
+{
+ "snapshot": "v2",
+ "oracle": [],
+ "runs": [
+  {
+   "id": "novel_ahn4_delft_flyover_N_predict_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_flyover_N_base_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_flyover_N_holes_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_orbit_N_holes_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_orbit_N_predict_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_orbit_N_base_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_zoom_N_predict_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_zoom_N_holes_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_zoom_N_base_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_pan_N_predict_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_pan_N_holes_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_pan_N_base_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_abrupt_N_predict_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_abrupt_N_base_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_ahn4_delft_abrupt_N_holes_net10_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_flyover_N_base_net10_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_flyover_N_predict_net10_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_flyover_N_holes_net10_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_orbit_N_predict_net10_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_orbit_N_holes_net10_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_orbit_N_base_net10_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_zoom_N_predict_net10_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_zoom_N_holes_net10_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_zoom_N_base_net10_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_pan_N_predict_net10_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_pan_N_holes_net10_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_pan_N_base_net10_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_abrupt_N_predict_net10_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "N_predict",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "predict": 200
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_abrupt_N_base_net10_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "N_base",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  },
+  {
+   "id": "novel_toronto3d_abrupt_N_holes_net10_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "N_holes",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu",
+    "wh": 1
+   },
+   "net": {
+    "mbps": 10,
+    "rttMs": 40
+   },
+   "rep": 0,
+   "batch": "novel"
+  }
+ ]
+}

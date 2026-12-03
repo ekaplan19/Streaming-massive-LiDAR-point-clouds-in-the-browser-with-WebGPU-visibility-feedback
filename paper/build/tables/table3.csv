@@ -1,0 +1,6 @@
+﻿Method,Device,Statistic,Cost per frame,Resource
+"WebGPU visibility and void pass, render benchmark",GTX 1650,Median,0.46 ms,GPU time
+WebGPU pass in streaming runs,GTX 1650,"Per run median, range over dataset and profile",0.53 to 0.61 ms,GPU time
+WebGPU pass in streaming runs,Intel UHD,Median,4.44 ms,GPU time
+"WebGL2 identifier buffer to PBO, fence, CPU counting",GTX 1650,Median,6.65 ms,Main thread CPU time
+"WebGL2 identifier buffer to PBO, fence, CPU counting",Intel UHD,Median of 5 (maximum 17.7 s),266 ms,Main thread CPU time

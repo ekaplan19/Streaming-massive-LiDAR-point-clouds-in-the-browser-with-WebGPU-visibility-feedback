@@ -1,0 +1,25 @@
+{
+ "run_counts_by_batch": {
+  "rep5": 525,
+  "rep10": 435,
+  "main": 105,
+  "ablation": 70,
+  "calib1": 65,
+  "igpu": 60,
+  "low": 30,
+  "novel": 30,
+  "external": 20,
+  "calib2": 10
+ },
+ "total_runs": 1350,
+ "v1_baselines_vs_later_reps": {
+  "n": 90,
+  "median_abs_diff_auc": 0.027,
+  "median_rel_diff_pct": 0.32
+ },
+ "repeatability_v1_vs_v2": {
+  "n": 10,
+  "median_diff": 0.012050129822455347,
+  "p": 0.1640625
+ }
+}

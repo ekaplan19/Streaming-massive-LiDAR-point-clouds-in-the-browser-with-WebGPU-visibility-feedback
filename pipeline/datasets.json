@@ -1,0 +1,83 @@
+{
+  "_note": "Datasets used in the paper. 'auto': fetched by scripts/fetch_datasets.py. 'auto-manual': download by hand (licence terms), then convert. Files go to data/raw/<id>/.",
+  "datasets": {
+    "ahn4_delft": {
+      "role": "main",
+      "description": "AHN4, Delft, GeoTiles sub-tile 37EN1_01 (1 x 1.25 km)",
+      "access": "auto",
+      "files": [
+        {
+          "url": "https://geotiles.citg.tudelft.nl/AHN4_T/37EN1_01.LAZ",
+          "name": "C_37EN1_01.LAZ",
+          "source_name": "AHN4_T/37EN1_01.LAZ"
+        }
+      ],
+      "crs": "EPSG:28992+5709",
+      "license": "CC BY 4.0 (GeoTiles sub-tile, © GeoTiles, TU Delft); AHN4 source data public domain (CC0 1.0, Het Waterschapshuis)",
+      "license_url": "https://geotiles.citg.tudelft.nl/",
+      "classes": {
+        "1": "unclassified (incl. vegetation)",
+        "2": "ground",
+        "6": "building",
+        "9": "water",
+        "14": "high tension",
+        "26": "civil structure"
+      }
+    },
+    "toronto3d": {
+      "role": "main",
+      "description": "Toronto-3D mobile LiDAR, Avenue Road, sections L001-L004, ~78M points, RGB",
+      "access": "auto-manual",
+      "access_url": "https://github.com/WeikaiTan/Toronto-3D",
+      "prepare": "Download Toronto_3D.zip (link on the source page) to data/raw/toronto3d/ and run: python scripts/fetch_datasets.py toronto3d",
+      "crs": "EPSG:26917",
+      "crs_note": "NAD83 / UTM zone 17N: the Toronto-3D paper (Tan et al., CVPRW 2020, Sec. 3.2) gives coordinates in this frame; the PLY headers carry no CRS tag",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "classes": {
+        "0": "unclassified",
+        "1": "road",
+        "2": "road marking",
+        "3": "natural",
+        "4": "building",
+        "5": "utility line",
+        "6": "pole",
+        "7": "car",
+        "8": "fence"
+      },
+      "licensor": "Geospatial Intelligence Lab, University of Waterloo",
+      "source_url": "https://github.com/WeikaiTan/Toronto-3D",
+      "citation": "Tan et al., CVPRW 2020, doi:10.1109/CVPRW50498.2020.00109"
+    },
+    "usgs3dep_sf": {
+      "role": "main",
+      "description": "USGS 3DEP CA_SanFrancisco_1_B23, San Francisco financial district, 500 x 500 m cut (centre -122.398, 37.792); high-rise, occlusion-heavy",
+      "access": "auto",
+      "prepare": "python pipeline/fetch_ept.py CA_SanFrancisco_1_B23 --lonlat -122.398 37.792 --size 500 --out data/raw/usgs3dep/sf_downtown.laz; python scripts/clean_noise.py data/raw/usgs3dep/sf_downtown.laz data/raw/usgs3dep_sf/sf_downtown_clean.laz (drops classes 7 and 18)",
+      "crs": "EPSG:3857",
+      "license": "US public domain (USGS 3DEP)",
+      "license_url": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "classes": {
+        "1": "unclassified (incl. buildings and vegetation)",
+        "2": "ground"
+      },
+      "note": "3DEP projects carry no building class, so the semantic term is weak on this set.",
+      "source_url": "https://registry.opendata.aws/usgs-lidar/"
+    },
+    "ahn4_calib": {
+      "role": "calibration",
+      "description": "AHN4 GeoTiles sub-tile 37EN1_02, used only for weight calibration; adjacent to the test sub-tile 37EN1_01, with which it shares a 40 m strip because each GeoTiles sub-tile carries a 20 m buffer",
+      "access": "auto",
+      "files": [
+        {
+          "url": "https://geotiles.citg.tudelft.nl/AHN4_T/37EN1_02.LAZ",
+          "name": "C_37EN1_02.LAZ",
+          "source_name": "AHN4_T/37EN1_02.LAZ"
+        }
+      ],
+      "crs": "EPSG:28992+5709",
+      "license": "CC BY 4.0 (GeoTiles sub-tile, © GeoTiles, TU Delft); AHN4 source data public domain (CC0 1.0, Het Waterschapshuis)",
+      "license_url": "https://geotiles.citg.tudelft.nl/"
+    }
+  }
+}

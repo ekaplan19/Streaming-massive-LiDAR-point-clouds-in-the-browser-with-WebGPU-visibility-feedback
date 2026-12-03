@@ -1,0 +1,466 @@
+{
+ "snapshot": "v1",
+ "oracle": [],
+ "runs": [
+  {
+   "id": "low_ahn4_delft_flyover_B3_foveated_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_flyover_B1_potree_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_flyover_P_full_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "flyover",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_orbit_P_full_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_orbit_B3_foveated_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_orbit_B1_potree_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "orbit",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_zoom_B3_foveated_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_zoom_P_full_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_zoom_B1_potree_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "zoom",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_pan_B3_foveated_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_pan_P_full_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_pan_B1_potree_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "pan",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_abrupt_B3_foveated_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_abrupt_B1_potree_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_ahn4_delft_abrupt_P_full_net5_r0",
+   "dataset": "ahn4_delft",
+   "path": "abrupt",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_flyover_B1_potree_net5_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_flyover_B3_foveated_net5_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_flyover_P_full_net5_r0",
+   "dataset": "toronto3d",
+   "path": "flyover",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_orbit_B3_foveated_net5_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_orbit_P_full_net5_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_orbit_B1_potree_net5_r0",
+   "dataset": "toronto3d",
+   "path": "orbit",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_zoom_B3_foveated_net5_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_zoom_P_full_net5_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_zoom_B1_potree_net5_r0",
+   "dataset": "toronto3d",
+   "path": "zoom",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_pan_B3_foveated_net5_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_pan_P_full_net5_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_pan_B1_potree_net5_r0",
+   "dataset": "toronto3d",
+   "path": "pan",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_abrupt_B3_foveated_net5_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "B3_foveated",
+   "params": {
+    "policy": "foveated"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_abrupt_B1_potree_net5_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "B1_potree",
+   "params": {
+    "policy": "potree"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  },
+  {
+   "id": "low_toronto3d_abrupt_P_full_net5_r0",
+   "dataset": "toronto3d",
+   "path": "abrupt",
+   "config": "P_full",
+   "params": {
+    "policy": "proposed",
+    "visibility": "gpu"
+   },
+   "net": {
+    "mbps": 5,
+    "rttMs": 150
+   },
+   "rep": 0,
+   "batch": "low"
+  }
+ ]
+}

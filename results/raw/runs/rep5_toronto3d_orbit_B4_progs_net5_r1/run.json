@@ -1,0 +1,61 @@
+{
+ "id": "rep5_toronto3d_orbit_B4_progs_net5_r1",
+ "dataset": "toronto3d",
+ "path": "orbit",
+ "config": "B4_progs",
+ "params": {
+  "policy": "progs"
+ },
+ "net": {
+  "mbps": 5,
+  "rttMs": 150
+ },
+ "rep": 1,
+ "batch": "rep5",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/toronto3d/tileset.json",
+  "policy": "progs",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 7897,
+  "bytes": 35978236,
+  "requests": 91,
+  "completed": 75,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 113,
+  "gpuMB": 58.29887390136719,
+  "evictions": 0,
+  "decodeMs": 1554.5999993085861,
+  "rendered": 65
+ },
+ "cdpTileBytes": 39195526,
+ "cdpTileRequests": 81,
+ "frames": 122,
+ "wallSeconds": 63.341,
+ "errors": [],
+ "finishedAt": "2026-10-14T04:52:07.419Z"
+}

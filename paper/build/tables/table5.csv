@@ -1,0 +1,8 @@
+﻿Policy,"LPIPS AUC, median [IQR]",Gaze AUC,t0.1 (s),Bytes to threshold (MB),"Success, n/75 (95% CI)",TTFF (ms),Total (MB)
+B1 Potree style (pixel radius),19.43 [6.71–30.37],20.59,42.0,24.5,50/75 (55 to 76%),199,37.7
+B2 SSE (3D Tiles default),19.20 [6.00–30.36],19.60,50.0,29.3,43/75 (46 to 68%),203,37.9
+B3 SSE with screen centre foveation,18.23 [5.45–30.39],19.96,46.5,28.0,40/75 (42 to 64%),200,37.6
+"B4 SSE × (1 + D), PRoGS style",20.11 [6.23–30.10],19.71,47.0,28.1,40/75 (42 to 64%),203,37.8
+"B5 SSE × G, attention only",17.20 [8.16–38.57],13.89,58.5,34.9,40/75 (42 to 64%),3525,37.7
+B6 Random order,24.64 [11.67–34.75],29.19,>60,n/a,25/75 (24 to 45%),3673,38.1
+Proposed,19.65 [5.80–30.47],20.22,47.0,28.5,45/75 (49 to 70%),202,37.8

@@ -1,0 +1,61 @@
+{
+ "id": "rep5_ahn4_delft_flyover_B3_foveated_net5_r1",
+ "dataset": "ahn4_delft",
+ "path": "flyover",
+ "config": "B3_foveated",
+ "params": {
+  "policy": "foveated"
+ },
+ "net": {
+  "mbps": 5,
+  "rttMs": 150
+ },
+ "rep": 1,
+ "batch": "rep5",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "foveated",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 8591,
+  "bytes": 37367064,
+  "requests": 99,
+  "completed": 99,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 72.95742797851562,
+  "evictions": 0,
+  "decodeMs": 1544.5000004768372,
+  "rendered": 10
+ },
+ "cdpTileBytes": 37390716,
+ "cdpTileRequests": 99,
+ "frames": 122,
+ "wallSeconds": 62.829,
+ "errors": [],
+ "finishedAt": "2026-10-14T03:35:20.370Z"
+}

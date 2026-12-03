@@ -1,0 +1,11 @@
+# Source code and docs: LF in the repository
+* text=auto eol=lf
+# Recorded results and the frozen client snapshots are stored byte for byte as produced/served
+results/** -text
+build/** -text
+*.csv -text
+*.png binary
+*.pdf binary
+*.glb binary
+*.laz binary
+paper/build/tables/** -text

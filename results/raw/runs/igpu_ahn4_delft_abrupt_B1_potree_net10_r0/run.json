@@ -1,0 +1,61 @@
+{
+ "id": "igpu_ahn4_delft_abrupt_B1_potree_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "abrupt",
+ "config": "B1_potree",
+ "params": {
+  "policy": "potree"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "igpu",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "intel",
+  "architecture": "gen-9"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "potree",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 1526,
+  "bytes": 74490580,
+  "requests": 226,
+  "completed": 210,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 34,
+  "gpuMB": 157.17156982421875,
+  "evictions": 0,
+  "decodeMs": 4663.199999809265,
+  "rendered": 30
+ },
+ "cdpTileBytes": 74540761,
+ "cdpTileRequests": 210,
+ "frames": 109,
+ "wallSeconds": 61.543,
+ "errors": [],
+ "finishedAt": "2026-10-14T20:11:03.319Z"
+}

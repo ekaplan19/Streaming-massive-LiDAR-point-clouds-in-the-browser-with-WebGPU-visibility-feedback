@@ -1,0 +1,59 @@
+{
+ "id": "main_usgs3dep_sf_flyover_B3_foveated_net10_r0",
+ "dataset": "usgs3dep_sf",
+ "path": "flyover",
+ "config": "B3_foveated",
+ "params": {
+  "policy": "foveated"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "main",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/usgs3dep_sf/tileset.json",
+  "policy": "foveated",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace"
+ },
+ "stats": {
+  "frame": 8793,
+  "bytes": 28423480,
+  "requests": 69,
+  "completed": 69,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 54.73907470703125,
+  "evictions": 0,
+  "decodeMs": 884.6000003814697,
+  "rendered": 10
+ },
+ "cdpTileBytes": 28439964,
+ "cdpTileRequests": 69,
+ "frames": 122,
+ "wallSeconds": 62.699,
+ "errors": [],
+ "finishedAt": "2026-10-13T04:00:31.284Z"
+}

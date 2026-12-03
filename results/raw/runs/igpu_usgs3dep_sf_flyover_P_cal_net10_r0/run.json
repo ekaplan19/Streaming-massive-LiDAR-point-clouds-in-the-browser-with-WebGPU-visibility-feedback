@@ -1,0 +1,65 @@
+{
+ "id": "igpu_usgs3dep_sf_flyover_P_cal_net10_r0",
+ "dataset": "usgs3dep_sf",
+ "path": "flyover",
+ "config": "P_cal",
+ "params": {
+  "policy": "proposed",
+  "visibility": "gpu",
+  "ws": 1,
+  "wd": 1,
+  "wg": 1
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "igpu",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "intel",
+  "architecture": "gen-9"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/usgs3dep_sf/tileset.json",
+  "policy": "proposed",
+  "visibility": "gpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 2217,
+  "bytes": 29332248,
+  "requests": 71,
+  "completed": 71,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 56.46250915527344,
+  "evictions": 0,
+  "decodeMs": 1175.7999993562698,
+  "rendered": 10
+ },
+ "cdpTileBytes": 29349210,
+ "cdpTileRequests": 71,
+ "frames": 122,
+ "wallSeconds": 61.476,
+ "errors": [],
+ "finishedAt": "2026-10-14T20:22:32.197Z"
+}

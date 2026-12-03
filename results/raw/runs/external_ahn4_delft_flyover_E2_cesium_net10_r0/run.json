@@ -1,0 +1,43 @@
+{
+ "id": "external_ahn4_delft_flyover_E2_cesium_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "flyover",
+ "config": "E2_cesium",
+ "params": {
+  "foveated": 0
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "external",
+ "viewer": "cesium-e2",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "webgl (cesium)"
+ },
+ "timestamps": false,
+ "cfg": {
+  "policy": "cesium",
+  "foveated": false,
+  "maxSSE": 8
+ },
+ "stats": {
+  "bytes": 0,
+  "requests": 105,
+  "completed": 105,
+  "failed": 0,
+  "inflight": 0,
+  "gpuMB": 96.38534545898438,
+  "evictions": 0,
+  "tilesLoaded": true
+ },
+ "cdpTileBytes": 39588914,
+ "cdpTileRequests": 105,
+ "frames": 122,
+ "wallSeconds": 62.193,
+ "errors": [],
+ "finishedAt": "2026-10-13T05:51:28.270Z"
+}

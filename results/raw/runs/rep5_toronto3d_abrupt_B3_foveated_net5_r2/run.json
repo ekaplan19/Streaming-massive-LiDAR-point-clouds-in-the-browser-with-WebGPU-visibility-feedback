@@ -1,0 +1,61 @@
+{
+ "id": "rep5_toronto3d_abrupt_B3_foveated_net5_r2",
+ "dataset": "toronto3d",
+ "path": "abrupt",
+ "config": "B3_foveated",
+ "params": {
+  "policy": "foveated"
+ },
+ "net": {
+  "mbps": 5,
+  "rttMs": 150
+ },
+ "rep": 2,
+ "batch": "rep5",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/toronto3d/tileset.json",
+  "policy": "foveated",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 8749,
+  "bytes": 37176064,
+  "requests": 94,
+  "completed": 78,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 107,
+  "gpuMB": 60.570037841796875,
+  "evictions": 0,
+  "decodeMs": 1321.1999999284744,
+  "rendered": 16
+ },
+ "cdpTileBytes": 37877587,
+ "cdpTileRequests": 80,
+ "frames": 122,
+ "wallSeconds": 63.378,
+ "errors": [],
+ "finishedAt": "2026-10-14T06:37:43.248Z"
+}

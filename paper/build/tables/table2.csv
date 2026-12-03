@@ -1,0 +1,18 @@
+﻿Pose and SSE threshold,Points (M),WebGPU sprite (ms),WebGPU compute (ms),WebGL2 points (ms),Compute speed up vs WebGL2
+"AHN4 orbit, SSE 16",1.91,5.2,3.5,4.0,1.14×
+"AHN4 orbit, SSE 8",3.52,9.6,5.0,7.0,1.40×
+"AHN4 orbit, SSE 4",6.96,19.5,8.6,13.5,1.57×
+"AHN4 orbit, SSE 2",13.15,37.5,15.7,25.7,1.64×
+"AHN4 orbit, SSE 1",26.89,n/r,31.4,55.1,1.75×
+"AHN4 flyover, SSE 16",1.64,4.2,3.1,3.8,1.23×
+"AHN4 flyover, SSE 8",2.90,8.0,4.1,6.4,1.56×
+"AHN4 flyover, SSE 4",7.01,21.5,8.5,15.2,1.79×
+"AHN4 flyover, SSE 2",16.02,n/r,19.9,34.9,1.75×
+"AHN4 flyover, SSE 1",22.27,n/r,28.8,51.8,1.80×
+"Toronto-3D pan, SSE 16",4.09,6.4,4.6,8.1,1.76×
+"Toronto-3D pan, SSE 8",4.54,7.0,4.8,9.0,1.88×
+"Toronto-3D pan, SSE 4",5.56,8.2,5.3,11.0,2.08×
+"Toronto-3D pan, SSE 2",6.10,8.9,5.5,11.9,2.16×
+"Toronto-3D pan, SSE 1",6.10,8.9,5.5,11.8,2.15×
+"Interpolated capacity at 16.7 ms, AHN4 orbit (M points)",,5.98,13.99,8.57,1.63×
+"Interpolated capacity at 16.7 ms, AHN4 flyover (M points)",,5.54,13.46,7.68,1.75×

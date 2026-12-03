@@ -1,0 +1,43 @@
+{
+ "id": "external_toronto3d_abrupt_E2_cesium_net10_r0",
+ "dataset": "toronto3d",
+ "path": "abrupt",
+ "config": "E2_cesium",
+ "params": {
+  "foveated": 0
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "external",
+ "viewer": "cesium-e2",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "webgl (cesium)"
+ },
+ "timestamps": false,
+ "cfg": {
+  "policy": "cesium",
+  "foveated": false,
+  "maxSSE": 8
+ },
+ "stats": {
+  "bytes": 0,
+  "requests": 75,
+  "completed": 75,
+  "failed": 0,
+  "inflight": 0,
+  "gpuMB": 73.14519882202148,
+  "evictions": 0,
+  "tilesLoaded": false
+ },
+ "cdpTileBytes": 35905551,
+ "cdpTileRequests": 76,
+ "frames": 122,
+ "wallSeconds": 62.245,
+ "errors": [],
+ "finishedAt": "2026-10-13T06:10:40.922Z"
+}

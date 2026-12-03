@@ -1,0 +1,61 @@
+{
+ "id": "rep10_ahn4_delft_pan_B6_random_net10_r4",
+ "dataset": "ahn4_delft",
+ "path": "pan",
+ "config": "B6_random",
+ "params": {
+  "policy": "random"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 4,
+ "batch": "rep10",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "random",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 6912,
+  "bytes": 64550680,
+  "requests": 179,
+  "completed": 179,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 133.84242248535156,
+  "evictions": 0,
+  "decodeMs": 3367.199999690056,
+  "rendered": 95
+ },
+ "cdpTileBytes": 64593452,
+ "cdpTileRequests": 179,
+ "frames": 122,
+ "wallSeconds": 62.608,
+ "errors": [],
+ "finishedAt": "2026-10-14T15:21:34.515Z"
+}

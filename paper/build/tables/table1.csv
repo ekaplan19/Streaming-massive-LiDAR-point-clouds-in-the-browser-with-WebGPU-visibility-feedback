@@ -1,0 +1,5 @@
+﻿Dataset,Points (M),Tiles,Payload (MB),Role
+"AHN4 Delft, GeoTiles 37EN1_01 (1 × 1.25 km)",49.6,998,343.9,Test
+"Toronto-3D, sections L001 to L004",78.3,"1,574",674.6,Test
+"USGS 3DEP CA_SanFrancisco_1_B23, 500 × 500 m",38.6,777,283.6,Test
+"AHN4 Delft, GeoTiles 37EN1_02",53.1,"1,068",366.5,Calibration

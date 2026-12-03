@@ -1,0 +1,62 @@
+{
+ "id": "novel_ahn4_delft_zoom_N_base_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "zoom",
+ "config": "N_base",
+ "params": {
+  "policy": "proposed",
+  "visibility": "gpu"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "novel",
+ "snapshot": "v2",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "proposed",
+  "visibility": "gpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 8152,
+  "bytes": 32464380,
+  "requests": 93,
+  "completed": 93,
+  "failed": 0,
+  "inflight": 0,
+  "candidates": 0,
+  "gpuMB": 66.78515625,
+  "evictions": 0,
+  "decodeMs": 673.9000005722046,
+  "rendered": 71
+ },
+ "cdpTileBytes": 32486598,
+ "cdpTileRequests": 93,
+ "frames": 122,
+ "wallSeconds": 62.55,
+ "errors": [],
+ "finishedAt": "2026-10-13T04:52:17.012Z"
+}

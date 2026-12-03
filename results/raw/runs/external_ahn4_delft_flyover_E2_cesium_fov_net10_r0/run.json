@@ -1,0 +1,45 @@
+{
+ "id": "external_ahn4_delft_flyover_E2_cesium_fov_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "flyover",
+ "config": "E2_cesium_fov",
+ "params": {
+  "foveated": 1
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "external",
+ "viewer": "cesium-e2",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "webgl (cesium)"
+ },
+ "timestamps": false,
+ "cfg": {
+  "policy": "cesium",
+  "foveated": true,
+  "maxSSE": 8
+ },
+ "stats": {
+  "bytes": 0,
+  "requests": 88,
+  "completed": 88,
+  "failed": 0,
+  "inflight": 0,
+  "gpuMB": 79.98960494995117,
+  "evictions": 0,
+  "tilesLoaded": true
+ },
+ "cdpTileBytes": 32787923,
+ "cdpTileRequests": 88,
+ "frames": 122,
+ "wallSeconds": 63.154,
+ "errors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ],
+ "finishedAt": "2026-10-13T05:50:24.318Z"
+}

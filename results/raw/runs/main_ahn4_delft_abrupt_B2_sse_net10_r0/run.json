@@ -1,0 +1,59 @@
+{
+ "id": "main_ahn4_delft_abrupt_B2_sse_net10_r0",
+ "dataset": "ahn4_delft",
+ "path": "abrupt",
+ "config": "B2_sse",
+ "params": {
+  "policy": "sse"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "main",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_delft/tileset.json",
+  "policy": "sse",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace"
+ },
+ "stats": {
+  "frame": 8487,
+  "bytes": 75197324,
+  "requests": 219,
+  "completed": 203,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 30,
+  "gpuMB": 151.78070068359375,
+  "evictions": 0,
+  "decodeMs": 2154.0999997854233,
+  "rendered": 37
+ },
+ "cdpTileBytes": 77793172,
+ "cdpTileRequests": 211,
+ "frames": 122,
+ "wallSeconds": 62.802,
+ "errors": [],
+ "finishedAt": "2026-10-13T01:47:35.375Z"
+}

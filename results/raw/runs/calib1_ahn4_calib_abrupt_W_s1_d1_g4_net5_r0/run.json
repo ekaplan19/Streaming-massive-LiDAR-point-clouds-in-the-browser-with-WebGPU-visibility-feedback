@@ -1,0 +1,65 @@
+{
+ "id": "calib1_ahn4_calib_abrupt_W_s1_d1_g4_net5_r0",
+ "dataset": "ahn4_calib",
+ "path": "abrupt",
+ "config": "W_s1_d1_g4",
+ "params": {
+  "policy": "proposed",
+  "visibility": "gpu",
+  "ws": 1,
+  "wd": 1,
+  "wg": 4
+ },
+ "net": {
+  "mbps": 5,
+  "rttMs": 150
+ },
+ "rep": 0,
+ "batch": "calib1",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/ahn4_calib/tileset.json",
+  "policy": "proposed",
+  "visibility": "gpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 4,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 8634,
+  "bytes": 37035172,
+  "requests": 119,
+  "completed": 103,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 53,
+  "gpuMB": 74.395263671875,
+  "evictions": 0,
+  "decodeMs": 789.7999995946884,
+  "rendered": 19
+ },
+ "cdpTileBytes": 37434087,
+ "cdpTileRequests": 104,
+ "frames": 122,
+ "wallSeconds": 62.539,
+ "errors": [],
+ "finishedAt": "2026-10-13T22:46:29.535Z"
+}

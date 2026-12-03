@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article below."
+title: "Streaming massive LiDAR point clouds in the browser with WebGPU visibility feedback: code, data and results"
+type: software
+authors:
+  - family-names: Kaplan
+    given-names: Enes
+    affiliation: "Department of Geomatics Engineering, Istanbul Technical University"
+    orcid: "https://orcid.org/0009-0002-0524-5130"
+  - family-names: Karipçin
+    given-names: Esma Melike
+    affiliation: "Department of Geomatics Engineering, Istanbul Technical University"
+    orcid: "https://orcid.org/0009-0001-3916-7786"
+  - family-names: Kuçak
+    given-names: Ramazan Alper
+    affiliation: "Department of Geomatics Engineering, Istanbul Technical University"
+    orcid: "https://orcid.org/0000-0002-1128-1552"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/ekaplan19/Streaming-massive-LiDAR-point-clouds-in-the-browser-with-WebGPU-visibility-feedback"
+keywords:
+  - WebGPU
+  - LiDAR
+  - point cloud
+  - 3D Tiles
+  - streaming
+  - visibility feedback
+  - web visualization
+preferred-citation:
+  type: article
+  title: "Streaming massive LiDAR point clouds in the browser with WebGPU visibility feedback"
+  authors:
+    - family-names: Kaplan
+      given-names: Enes
+      orcid: "https://orcid.org/0009-0002-0524-5130"
+    - family-names: Karipçin
+      given-names: Esma Melike
+      orcid: "https://orcid.org/0009-0001-3916-7786"
+    - family-names: Kuçak
+      given-names: Ramazan Alper
+      orcid: "https://orcid.org/0000-0002-1128-1552"
+  journal: "Engineering Science and Technology, an International Journal"
+  year: 2026
+  status: submitted

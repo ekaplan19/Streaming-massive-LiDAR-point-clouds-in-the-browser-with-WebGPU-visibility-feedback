@@ -1,0 +1,61 @@
+{
+ "id": "igpu_toronto3d_orbit_B1_potree_net10_r0",
+ "dataset": "toronto3d",
+ "path": "orbit",
+ "config": "B1_potree",
+ "params": {
+  "policy": "potree"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "igpu",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "intel",
+  "architecture": "gen-9"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/toronto3d/tileset.json",
+  "policy": "potree",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 1558,
+  "bytes": 74825204,
+  "requests": 169,
+  "completed": 153,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 66,
+  "gpuMB": 125.34796142578125,
+  "evictions": 0,
+  "decodeMs": 6056.300000071526,
+  "rendered": 109
+ },
+ "cdpTileBytes": 74861762,
+ "cdpTileRequests": 153,
+ "frames": 118,
+ "wallSeconds": 61.887,
+ "errors": [],
+ "finishedAt": "2026-10-14T20:17:19.532Z"
+}

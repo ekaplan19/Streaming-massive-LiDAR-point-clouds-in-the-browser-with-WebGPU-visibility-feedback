@@ -1,0 +1,12 @@
+# SHA-256 of the input files used for the published runs (October 2026).
+# AHN4 tiles and the Toronto-3D archive are byte-stable downloads. The USGS cut and the Toronto LAZ files are
+# regenerated locally and are checked by point count instead (scripts/fetch_datasets.py); their hashes are listed for reference.
+b12bbd09adcb93432771d49627bc3178b9a4952ca3d5b8704a5cf58a217e8c7a  data/raw/ahn4_delft/C_37EN1_01.LAZ
+d72b9192014b8312d612bb6be6a9a55a6d90a8abfb318a9a77a90439f8f58e27  data/raw/ahn4_calib/C_37EN1_02.LAZ
+3bbfccb2d4f8f53ea36e78525b6570f845a9f71b42d06a3c4cd1aa2d85bcbd41  data/raw/toronto3d/Toronto_3D.zip
+b4117362e48aa625676730de897393b40311ae1702196f941817956261efe7dc  data/raw/usgs3dep/sf_downtown.laz
+a548bc55627b3d2286fbea52294437a8e399db17b1f9b7945ba4490dbfac8f18  data/raw/usgs3dep_sf/sf_downtown_clean.laz
+41bc0cf3fb022dd4ba33f1018c998be5b313fd70344e0011044c4acc87330b2c  data/raw/toronto3d/L001.laz
+bf57897c5cec4e3c49e5fca82299bd478d212706f188a21ebddec1e0e2ada0ef  data/raw/toronto3d/L002.laz
+076b0e1320e43897c986a175d11c28fc4a85c4714aee44340fb490cf8e68a4ea  data/raw/toronto3d/L003.laz
+48c427089a7b088da075fa2e26f9eb08738ed36c8ab87dc53386e7ab05089fda  data/raw/toronto3d/L004.laz

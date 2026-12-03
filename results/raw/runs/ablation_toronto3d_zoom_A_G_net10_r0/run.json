@@ -1,0 +1,63 @@
+{
+ "id": "ablation_toronto3d_zoom_A_G_net10_r0",
+ "dataset": "toronto3d",
+ "path": "zoom",
+ "config": "A_G",
+ "params": {
+  "policy": "proposed",
+  "visibility": "cpu",
+  "ws": 0,
+  "wd": 0,
+  "wg": 1
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 0,
+ "batch": "ablation",
+ "snapshot": "v1",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/toronto3d/tileset.json",
+  "policy": "proposed",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 0,
+  "wd": 0,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace"
+ },
+ "stats": {
+  "frame": 6348,
+  "bytes": 74761248,
+  "requests": 174,
+  "completed": 158,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 24,
+  "gpuMB": 123.67794799804688,
+  "evictions": 0,
+  "decodeMs": 2150.6000002622604,
+  "rendered": 144
+ },
+ "cdpTileBytes": 75300911,
+ "cdpTileRequests": 160,
+ "frames": 122,
+ "wallSeconds": 62.213,
+ "errors": [],
+ "finishedAt": "2026-10-13T03:29:27.580Z"
+}

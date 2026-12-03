@@ -1,0 +1,61 @@
+{
+ "id": "rep10_usgs3dep_sf_zoom_B1_potree_net10_r2",
+ "dataset": "usgs3dep_sf",
+ "path": "zoom",
+ "config": "B1_potree",
+ "params": {
+  "policy": "potree"
+ },
+ "net": {
+  "mbps": 10,
+  "rttMs": 40
+ },
+ "rep": 2,
+ "batch": "rep10",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/usgs3dep_sf/tileset.json",
+  "policy": "potree",
+  "visibility": "cpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 5729,
+  "bytes": 72369480,
+  "requests": 194,
+  "completed": 180,
+  "failed": 0,
+  "inflight": 14,
+  "candidates": 0,
+  "gpuMB": 145.7969512939453,
+  "evictions": 0,
+  "decodeMs": 3157.6000006198883,
+  "rendered": 151
+ },
+ "cdpTileBytes": 74417871,
+ "cdpTileRequests": 186,
+ "frames": 122,
+ "wallSeconds": 62.48,
+ "errors": [],
+ "finishedAt": "2026-10-14T06:18:29.619Z"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Streaming massive LiDAR point clouds in the browser with WebGPU visibility feedback: code, data and results",
+  "upload_type": "software",
+  "description": "Code and per-run results of the article (submitted to Engineering Science and Technology, an International Journal): WebGPU/WebGL2 streaming client, 3D Tiles data pipeline, Playwright/CDP measurement harness, results of 1,350 streaming runs and the render benchmark, and the scripts that regenerate Tables 1-9 and Figs. 2-7. Code: MIT. Results and documentation: CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Kaplan, Enes",
+      "affiliation": "Istanbul Technical University",
+      "orcid": "0009-0002-0524-5130"
+    },
+    {
+      "name": "Karipçin, Esma Melike",
+      "affiliation": "Istanbul Technical University",
+      "orcid": "0009-0001-3916-7786"
+    },
+    {
+      "name": "Kuçak, Ramazan Alper",
+      "affiliation": "Istanbul Technical University",
+      "orcid": "0000-0002-1128-1552"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "WebGPU",
+    "LiDAR",
+    "point cloud",
+    "3D Tiles",
+    "streaming",
+    "visibility feedback",
+    "web visualization"
+  ],
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.1109/CVPRW50498.2020.00109",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    }
+  ]
+}

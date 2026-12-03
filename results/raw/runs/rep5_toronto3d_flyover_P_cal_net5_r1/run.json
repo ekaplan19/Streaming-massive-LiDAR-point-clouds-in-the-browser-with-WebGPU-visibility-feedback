@@ -1,0 +1,65 @@
+{
+ "id": "rep5_toronto3d_flyover_P_cal_net5_r1",
+ "dataset": "toronto3d",
+ "path": "flyover",
+ "config": "P_cal",
+ "params": {
+  "policy": "proposed",
+  "visibility": "gpu",
+  "ws": 1,
+  "wd": 1,
+  "wg": 1
+ },
+ "net": {
+  "mbps": 5,
+  "rttMs": 150
+ },
+ "rep": 1,
+ "batch": "rep5",
+ "snapshot": "v3",
+ "browser": "155.0.8059.40",
+ "adapter": {
+  "vendor": "nvidia",
+  "architecture": "turing"
+ },
+ "timestamps": true,
+ "cfg": {
+  "tileset": "/data/3dtiles/toronto3d/tileset.json",
+  "policy": "proposed",
+  "visibility": "gpu",
+  "maxSSE": 8,
+  "memoryBudgetMB": 512,
+  "concurrency": 16,
+  "pointSize": 2,
+  "ws": 1,
+  "wd": 1,
+  "wg": 1,
+  "sigmaDeg": 5,
+  "bytesNorm": true,
+  "profile": "general",
+  "colorMode": null,
+  "seed": 1,
+  "gazeSource": "trace",
+  "predictMs": 0,
+  "wh": 0
+ },
+ "stats": {
+  "frame": 8771,
+  "bytes": 36307548,
+  "requests": 94,
+  "completed": 78,
+  "failed": 0,
+  "inflight": 16,
+  "candidates": 36,
+  "gpuMB": 58.35955810546875,
+  "evictions": 0,
+  "decodeMs": 1217.4999996423721,
+  "rendered": 12
+ },
+ "cdpTileBytes": 37782082,
+ "cdpTileRequests": 81,
+ "frames": 122,
+ "wallSeconds": 63.041,
+ "errors": [],
+ "finishedAt": "2026-10-14T02:49:29.685Z"
+}
