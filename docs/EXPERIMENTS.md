@@ -43,7 +43,7 @@ The main matrix has 1,050 runs (`main` B1–B6, `rep10`, `rep5`); with the other
   trace (`harness/make_paths.py`).
 - Network shaped with CDP `Network.emulateNetworkConditions`; browser cache disabled. The tileset description is loaded
   before playback.
-- A frame is captured every 0.5 s of path time. 33 of the 60 iGPU runs captured fewer frames (108–120 instead of 121).
+- A frame is captured every 0.5 s of path time. 33 of the 60 iGPU runs captured fewer frames (108–118 instead of 121).
 - Oracle: same client, renderer, point size and SSE threshold, 3,200 MB budget, unthrottled network; each pose is drawn
   only after all requested tiles are loaded.
 - `cdp_bytes.json` is missing for the 70 `main` runs on AHN4 and Toronto-3D, which were recorded before it was added.
